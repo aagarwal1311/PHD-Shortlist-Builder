@@ -40,9 +40,6 @@ def generate_why_match(domain, evidence):
         
     return f"This supervisor is an excellent match due to their specific focus on {domain}, particularly demonstrated by {target_work}, which aligns perfectly with your stated research interests."
 
-# ==========================================
-# DETERMINISTIC FILTERS
-# ==========================================
 
 def filter_career_stage(supervisors):
     """
@@ -72,9 +69,6 @@ def load_rl_weights():
     # If the feedback script hasn't run yet, return empty defaults
     return {"supervisor_scores": {}, "institution_scores": {}}
 
-# ==========================================
-# CORE MATCHING & EXPORT
-# ==========================================
 
 def match_and_export(supervisors, student):
     """Matches supervisors, applies RL weights, sorts, and exports the JSON."""
@@ -131,9 +125,6 @@ def match_and_export(supervisors, student):
         
     return output_path, len(final_shortlist)
 
-# ==========================================
-# PIPELINE EXECUTION
-# ==========================================
 
 def run_end_to_end(student_file_path):
     print(f"\n🚀 Starting Ambitio Pipeline with input: {student_file_path}")
