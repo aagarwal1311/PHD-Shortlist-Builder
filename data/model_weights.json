@@ -1,0 +1,14 @@
+{
+    "supervisor_scores": {
+        "TRAP_NAME_1": -5.0,
+        "VALID_PI_88": 20.0,
+        "VALID_PI_12": -2.0,
+        "VALID_PI_99": -2.0
+    },
+    "institution_scores": {
+        "Harvard University": -5.0,
+        "MIT": 20.0,
+        "Stanford University": -2.0,
+        "University of Oxford": -2.0
+    }
+}

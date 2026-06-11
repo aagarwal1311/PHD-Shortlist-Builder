@@ -1,0 +1,6 @@
+student_id,supervisor_id,institution,outcome
+STU_001,TRAP_NAME_1,Harvard University,REJECT
+STU_002,VALID_PI_88,MIT,ADMIT
+STU_003,VALID_PI_12,Stanford University,NO_REPLY
+STU_004,VALID_PI_88,MIT,ADMIT
+STU_005,VALID_PI_99,University of Oxford,NO_REPLY

@@ -1,0 +1,19 @@
+{
+    "id": "STU_106419",
+    "education_history": [
+        {
+            "degree": "MSc Clinical Psychology",
+            "institution": "University College London",
+            "grades": "Distinction",
+            "thesis": "Impact of trauma-informed care on adolescent anxiety"
+        }
+    ],
+    "skills": ["Python", "SPSS", "Qualitative Analysis", "Clinical Interviewing"],
+    "projects": ["Adolescent Anxiety Intervention Program"],
+    "publications": ["Smith, J. (2024). Trauma interventions in youth. Journal of Clinical Psych."],
+    "research_interests": ["Clinical Psychology", "Trauma-Informed Care", "Adolescent Mental Health"],
+    "target_countries": ["United States", "United Kingdom", "Australia"],
+    "target_intake": "Fall 2027",
+    "intro_call_summary": "Student is highly motivated to research adolescent trauma. Looking for PIs with strong clinical background and active funding.",
+    "raw_resume_text": "JANE SMITH\nEducation: UCL, MSc... Skills: Python, SPSS... Experience: Research Assistant..."
+}
